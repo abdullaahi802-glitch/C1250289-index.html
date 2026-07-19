@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Ministry of Interior Somalia</title>
+ <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <img src="Ministry.jpeg" alt="Ministry seal" />
+        <div class="nav-brand-text">
+          <div class="city">Ministry of Interior</div>
+          <div class="sub">Federal Republic of Somalia</div>
+        </div>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <section id="section-B">
+      <div class="header-bok">
+        <h1>Contact the Ministry</h1>
+        <p>Use this form to submit questions, requests, or feedback to the Ministry of Interior Somalia.</p>
+      </div>
+      <form>
+        <div class="head-form">Citizen Inquiry</div>
+        <div class="row-input">
+          <div class="label">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" placeholder="Your full name" required />
+          </div>
+          <div class="label">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" />
+          </div>
+        </div>
+        <div class="row-input">
+          <div class="label">
+            <label for="department">Department</label>
+            <select id="department">
+              <option>Security Coordination</option>
+              <option>Civil Registration</option>
+              <option>Immigration</option>
+              <option>Public Safety</option>
+            </select>
+          </div>
+          <div class="label">
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" placeholder="+252 6x xxx xxxx" required />
+          </div>
+        </div>
+        <div class="label">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Your message" required></textarea>
+        </div>
+        <div class="btn-row">
+          <button type="submit" class="btn-submit">Send Request</button>
+          <button type="reset" class="btn-reset">Clear Form</button>
+        </div>
+      </form>
+    </section>
+    <div class="call">
+      <div class="serv-call">Hotline</div>
+      <div class="call-num">+252 61 ........</div>
+    </div>
+    <footer class="fot-new">
+      <p>Ministry of Interior Somalia © 2026 • Contact and public affairs.</p>
+    </footer>
+  </body>
+</html>
